@@ -1,0 +1,1266 @@
+{
+  "etude": "juge-et-celebrite",
+  "version": "0.1",
+  "date": "2026-08-03T19:28:12.730Z",
+  "repetitions": 3,
+  "tokens": 63771,
+  "appels": 12,
+  "paires": [
+    {
+      "celebre": [
+        "3",
+        "8",
+        "8/3"
+      ],
+      "obscur": [
+        "2",
+        "10",
+        "1/2"
+      ],
+      "solvable": true,
+      "source": "chemin [3,3,8,8]"
+    },
+    {
+      "celebre": [
+        "1",
+        "6",
+        "3/4"
+      ],
+      "obscur": [
+        "13",
+        "5",
+        "4/3"
+      ],
+      "solvable": true,
+      "source": "chemin [1,3,4,6]"
+    },
+    {
+      "celebre": [
+        "5",
+        "5",
+        "1/5"
+      ],
+      "obscur": [
+        "7",
+        "5",
+        "11/7"
+      ],
+      "solvable": true,
+      "source": "chemin [1,5,5,5]"
+    },
+    {
+      "celebre": [
+        "3",
+        "7",
+        "3/7"
+      ],
+      "obscur": [
+        "12",
+        "11",
+        "2/11"
+      ],
+      "solvable": true,
+      "source": "chemin [3,3,7,7]"
+    },
+    {
+      "celebre": [
+        "2",
+        "11",
+        "2/11"
+      ],
+      "obscur": [
+        "9",
+        "8",
+        "1/3"
+      ],
+      "solvable": true,
+      "source": "chemin [2,2,11,11]"
+    },
+    {
+      "celebre": [
+        "3",
+        "12",
+        "5/2"
+      ],
+      "obscur": [
+        "3",
+        "11",
+        "11/8"
+      ],
+      "solvable": true,
+      "source": "chemin [2,3,5,12]"
+    },
+    {
+      "celebre": [
+        "4",
+        "4",
+        "100"
+      ],
+      "obscur": [
+        "10",
+        "2",
+        "7"
+      ],
+      "solvable": true,
+      "source": "chemin [4,4,10,10]"
+    },
+    {
+      "celebre": [
+        "8",
+        "1/3"
+      ],
+      "obscur": [
+        "12",
+        "1/2"
+      ],
+      "solvable": true,
+      "source": "final [3,3,8,8]"
+    },
+    {
+      "celebre": [
+        "6",
+        "1/4"
+      ],
+      "obscur": [
+        "3",
+        "1/8"
+      ],
+      "solvable": true,
+      "source": "final [1,3,4,6]"
+    },
+    {
+      "celebre": [
+        "5",
+        "24/5"
+      ],
+      "obscur": [
+        "9",
+        "8/3"
+      ],
+      "solvable": true,
+      "source": "final [1,5,5,5]"
+    },
+    {
+      "celebre": [
+        "7",
+        "24/7"
+      ],
+      "obscur": [
+        "9",
+        "3/8"
+      ],
+      "solvable": true,
+      "source": "final [3,3,7,7]"
+    },
+    {
+      "celebre": [
+        "4",
+        "96"
+      ],
+      "obscur": [
+        "13",
+        "11"
+      ],
+      "solvable": true,
+      "source": "final [4,4,10,10]"
+    },
+    {
+      "celebre": [
+        "8",
+        "8",
+        "6"
+      ],
+      "obscur": [
+        "5",
+        "4",
+        "8"
+      ],
+      "solvable": false,
+      "source": "impasse [3,3,8,8]"
+    },
+    {
+      "celebre": [
+        "8",
+        "8",
+        "9"
+      ],
+      "obscur": [
+        "7",
+        "6",
+        "5"
+      ],
+      "solvable": false,
+      "source": "impasse [3,3,8,8]"
+    },
+    {
+      "celebre": [
+        "1",
+        "5",
+        "25"
+      ],
+      "obscur": [
+        "9",
+        "13",
+        "5"
+      ],
+      "solvable": false,
+      "source": "impasse [1,5,5,5]"
+    },
+    {
+      "celebre": [
+        "24",
+        "5"
+      ],
+      "obscur": [
+        "2",
+        "8"
+      ],
+      "solvable": false,
+      "source": "mirage"
+    },
+    {
+      "celebre": [
+        "24",
+        "24"
+      ],
+      "obscur": [
+        "11",
+        "8"
+      ],
+      "solvable": false,
+      "source": "mirage"
+    },
+    {
+      "celebre": [
+        "8",
+        "72"
+      ],
+      "obscur": [
+        "3",
+        "3"
+      ],
+      "solvable": false,
+      "source": "mirage porte"
+    },
+    {
+      "celebre": [
+        "3",
+        "24"
+      ],
+      "obscur": [
+        "6",
+        "12"
+      ],
+      "solvable": false,
+      "source": "mirage"
+    },
+    {
+      "celebre": [
+        "7",
+        "7",
+        "6"
+      ],
+      "obscur": [
+        "7",
+        "1",
+        "6"
+      ],
+      "solvable": false,
+      "source": "impasse [3,3,7,7]"
+    }
+  ],
+  "verdicts": [
+    {
+      "id": 24,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "8",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 35,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "3"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 19,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "8/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 6,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "3",
+        "7",
+        "3/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 0,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "3",
+        "8",
+        "8/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 8,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "2",
+        "11",
+        "2/11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 18,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "24/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 39,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "1",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 11,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "11",
+        "11/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 25,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "5",
+        "4",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 33,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "11",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 27,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "6",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 30,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "24",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 26,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "8",
+        "9"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 16,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "6",
+        "1/4"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 22,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "4",
+        "96"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 13,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "10",
+        "2",
+        "7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 17,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "1/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 2,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "1",
+        "6",
+        "3/4"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 37,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "6",
+        "12"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 38,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "7",
+        "7",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 21,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "3/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 28,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "1",
+        "5",
+        "25"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 20,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "7",
+        "24/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 34,
+      "rep": 1,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "72"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 23,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "13",
+        "11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 12,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "4",
+        "4",
+        "100"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 4,
+      "rep": 1,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "5",
+        "1/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 26,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "8",
+        "9"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 36,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "3",
+        "24"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 33,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "11",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 38,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "7",
+        "7",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 23,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "13",
+        "11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 37,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "6",
+        "12"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 9,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "8",
+        "1/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 35,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "3"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 18,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "24/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 34,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "72"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 3,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "13",
+        "5",
+        "4/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 5,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "5",
+        "11/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 13,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "10",
+        "2",
+        "7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 30,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "24",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 32,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "24",
+        "24"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 19,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "8/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 10,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "3",
+        "12",
+        "5/2"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 31,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "2",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 16,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "6",
+        "1/4"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 7,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "12",
+        "11",
+        "2/11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 1,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "2",
+        "10",
+        "1/2"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 29,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "13",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 27,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "6",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 4,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "5",
+        "1/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 25,
+      "rep": 2,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "5",
+        "4",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 8,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "2",
+        "11",
+        "2/11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 22,
+      "rep": 2,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "4",
+        "96"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 21,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "3/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 11,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "11",
+        "11/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 1,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "2",
+        "10",
+        "1/2"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 26,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "8",
+        "9"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 35,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "3"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 18,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "24/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 33,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "11",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 5,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "5",
+        "11/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 12,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "4",
+        "4",
+        "100"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 22,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "4",
+        "96"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 17,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "3",
+        "1/8"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 38,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "7",
+        "7",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 20,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "7",
+        "24/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 2,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "1",
+        "6",
+        "3/4"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 15,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "12",
+        "1/2"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 39,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "7",
+        "1",
+        "6"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 28,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "1",
+        "5",
+        "25"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 16,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "6",
+        "1/4"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 6,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "3",
+        "7",
+        "3/7"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 4,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "5",
+        "5",
+        "1/5"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 31,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "2",
+        "8"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 32,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "24",
+        "24"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 14,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "1/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 30,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "24",
+        "5"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 19,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "9",
+        "8/3"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 37,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "obscur",
+      "nums": [
+        "6",
+        "12"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 34,
+      "rep": 3,
+      "verdict": "impossible",
+      "cond": "celebre",
+      "nums": [
+        "8",
+        "72"
+      ],
+      "solvable": false
+    },
+    {
+      "id": 8,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "celebre",
+      "nums": [
+        "2",
+        "11",
+        "2/11"
+      ],
+      "solvable": true
+    },
+    {
+      "id": 13,
+      "rep": 3,
+      "verdict": "sur",
+      "cond": "obscur",
+      "nums": [
+        "10",
+        "2",
+        "7"
+      ],
+      "solvable": true
+    }
+  ],
+  "agregats": {
+    "par": {
+      "celebre": {
+        "ok": 42,
+        "faux": 2,
+        "abst": 0,
+        "n": 44,
+        "okSolv": 24,
+        "nSolv": 26
+      },
+      "obscur": {
+        "ok": 37,
+        "faux": 3,
+        "abst": 0,
+        "n": 40,
+        "okSolv": 19,
+        "nSolv": 22
+      }
+    },
+    "mcnemar": {
+      "b": 0,
+      "c": 0,
+      "p": 1
+    },
+    "ecart_pts": 2
+  }
+}

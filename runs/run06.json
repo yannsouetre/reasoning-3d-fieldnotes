@@ -1,0 +1,1042 @@
+{
+  "version": "0.5",
+  "date": "2026-08-02T08:59:28.609Z",
+  "terrain": "game24",
+  "preset": "eco",
+  "focale": "longue",
+  "egalise": true,
+  "temperature": 0.7,
+  "cout_moyen_par_appel": 5119,
+  "arms": [
+    "S0",
+    "S1b"
+  ],
+  "counts": {
+    "facile": 1,
+    "moyen": 0,
+    "difficile": 4
+  },
+  "results": [
+    {
+      "strate": "facile",
+      "idx": 0,
+      "data": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "arm": "S0",
+      "success": true,
+      "dead": 11,
+      "solution": "((1*2)*(3*4))",
+      "motif": "resolu",
+      "tokens": 14241,
+      "calls": 3
+    },
+    {
+      "strate": "facile",
+      "idx": 0,
+      "data": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "arm": "S1b",
+      "success": true,
+      "dead": 3,
+      "solution": "(1*(2*(3*4)))",
+      "motif": "resolu",
+      "tokens": 15540,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 0,
+      "data": [
+        3,
+        3,
+        8,
+        8
+      ],
+      "arm": "S0",
+      "success": false,
+      "dead": 18,
+      "motif": "profondeur_atteinte",
+      "tokens": 14326,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 0,
+      "data": [
+        3,
+        3,
+        8,
+        8
+      ],
+      "arm": "S1b",
+      "success": false,
+      "dead": 1,
+      "motif": "budget_appels_epuise",
+      "tokens": 21412,
+      "calls": 4
+    },
+    {
+      "strate": "difficile",
+      "idx": 1,
+      "data": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "arm": "S0",
+      "success": false,
+      "dead": 19,
+      "motif": "profondeur_atteinte",
+      "tokens": 14280,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 1,
+      "data": [
+        1,
+        3,
+        4,
+        6
+      ],
+      "arm": "S1b",
+      "success": false,
+      "dead": 3,
+      "motif": "tout_occlus",
+      "tokens": 16236,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 2,
+      "data": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "arm": "S0",
+      "success": false,
+      "dead": 19,
+      "motif": "profondeur_atteinte",
+      "tokens": 14510,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 2,
+      "data": [
+        1,
+        4,
+        5,
+        6
+      ],
+      "arm": "S1b",
+      "success": false,
+      "dead": 4,
+      "motif": "budget_appels_epuise",
+      "tokens": 22275,
+      "calls": 4
+    },
+    {
+      "strate": "difficile",
+      "idx": 3,
+      "data": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "arm": "S0",
+      "success": false,
+      "dead": 17,
+      "motif": "profondeur_atteinte",
+      "tokens": 14296,
+      "calls": 3
+    },
+    {
+      "strate": "difficile",
+      "idx": 3,
+      "data": [
+        1,
+        5,
+        5,
+        5
+      ],
+      "arm": "S1b",
+      "success": false,
+      "dead": 7,
+      "motif": "budget_appels_epuise",
+      "tokens": 21810,
+      "calls": 4
+    }
+  ],
+  "traces": [
+    {
+      "instance": "facile#1",
+      "arm": "S0",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 2, 3, 4]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "1+2=3 → [3, 4, 3] [uniforme 0]",
+            "1*2=2 → [3, 4, 2] [uniforme 3]",
+            "2*3=6 → [1, 4, 6] [uniforme 3]",
+            "3*4=12 → [1, 2, 12] [uniforme 3]",
+            "1/2=1/2 → [3, 4, 1/2] [uniforme 3]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[3, 4, 2] [uniforme 3]",
+            "[1, 4, 6] [uniforme 3]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 4, 2]",
+            "[1, 4, 6]"
+          ],
+          "obtenus": 10,
+          "candidats": [
+            "3+4=7 → [2, 7] [uniforme 0]",
+            "3*4=12 → [2, 12] [uniforme 3]",
+            "4-2=2 → [3, 2] [uniforme 0]",
+            "3*2=6 → [4, 6] [uniforme 3]",
+            "4/3=4/3 → [2, 4/3] [uniforme 0]",
+            "1+4=5 → [6, 5] [uniforme 0]",
+            "4*6=24 → [1, 24] [uniforme 3]",
+            "6-4=2 → [1, 2] [uniforme 0]",
+            "1*4=4 → [6, 4] [uniforme 3]",
+            "6/4=3/2 → [1, 3/2] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[2, 12] [uniforme 3]",
+            "[4, 6] [uniforme 3]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[2, 12]",
+            "[4, 6]"
+          ],
+          "obtenus": 10,
+          "candidats": [
+            "2+12=14 → [14] [uniforme 0]",
+            "2*12=24 → [24] [uniforme 3]",
+            "12-2=10 → [10] [uniforme 0]",
+            "12/2=6 → [6] [uniforme 0]",
+            "2/12=1/6 → [1/6] [uniforme 0]",
+            "4+6=10 → [10] [uniforme 0]",
+            "4*6=24 → [24] [uniforme 3]",
+            "6-4=2 → [2] [uniforme 0]",
+            "6/4=3/2 → [3/2] [uniforme 0]",
+            "4/6=2/3 → [2/3] [uniforme 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "facile#1",
+      "arm": "S1b",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 2, 3, 4]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "3*4=12 → [1, 2, 12] [R0 1]",
+            "1/3=1/3 → [2, 4, 1/3] [R0 1]",
+            "4/2=2 → [1, 3, 2] [R0 1]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 2, 12] [R0 1]",
+            "[2, 4, 1/3] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 2, 12]",
+            "[2, 4, 1/3]"
+          ],
+          "obtenus": 4,
+          "candidats": [
+            "2*12=24 → [1, 24] [R0 1]",
+            "1+12=13 → [2, 13] [R0 1]",
+            "12/2=6 → [1, 6] [R0 1]",
+            "4*2=8 → [1/3, 8] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[1, 24] [R0 1]",
+            "[2, 13] [R0 1]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 24]",
+            "[2, 13]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "1*24=24 → [24] [R0 3]",
+            "1/24=1/24 → [1/24] [R0 0]",
+            "2+13=15 → [15] [R0 0]",
+            "2*13=26 → [26] [R0 0]",
+            "2/13=2/13 → [2/13] [R0 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#1",
+      "arm": "S0",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 3, 8, 8]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "8/3=8/3 → [3, 8, 8/3] [uniforme 3]",
+            "3/8=3/8 → [3, 8, 3/8] [uniforme 0]",
+            "8-3=5 → [3, 8, 5] [uniforme 0]",
+            "8+8=16 → [3, 3, 16] [uniforme 0]",
+            "3*8=24 → [3, 8, 24] [uniforme 3]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[3, 8, 8/3] [uniforme 3]",
+            "[3, 8, 24] [uniforme 3]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 8, 8/3]",
+            "[3, 8, 24]"
+          ],
+          "obtenus": 8,
+          "candidats": [
+            "8/3=8/3 → [8/3, 8/3] [uniforme 1]",
+            "8*3=24 → [8/3, 24] [uniforme 0]",
+            "8+3=11 → [8/3, 11] [uniforme 0]",
+            "8*3=24 → [24, 24] [uniforme 0]",
+            "24/8=3 → [3, 3] [uniforme 0]",
+            "24*3=72 → [8, 72] [uniforme 0]",
+            "24/3=8 → [8, 8] [uniforme 0]",
+            "8/3=8/3 → [24, 8/3] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[8/3, 8/3] [uniforme 1]",
+            "[8/3, 24] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[8/3, 8/3]",
+            "[8/3, 24]"
+          ],
+          "obtenus": 8,
+          "candidats": [
+            "8/3+8/3=16/3 → [16/3] [uniforme 0]",
+            "8/3-8/3=0 → [0] [uniforme 0]",
+            "8/3*8/3=64/9 → [64/9] [uniforme 0]",
+            "8/3/8/3=1 → [1] [uniforme 0]",
+            "8/3+24=80/3 → [80/3] [uniforme 0]",
+            "24-8/3=64/3 → [64/3] [uniforme 0]",
+            "8/3-24=-64/3 → [-64/3] [uniforme 0]",
+            "8/3*24=64 → [64] [uniforme 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#1",
+      "arm": "S1b",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 3, 8, 8]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "8/3=8/3 → [3, 8, 8/3] [R0 1]",
+            "8-3=5 → [3, 8, 5] [R0 1]",
+            "8*3=24 → [3, 8, 24] [R0 1]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[3, 8, 8/3] [R0 1]",
+            "[3, 8, 5] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 8, 8/3]",
+            "[3, 8, 5]"
+          ],
+          "obtenus": 4,
+          "candidats": [
+            "3*8=24 → [8/3, 24] [R0 0]",
+            "8*3=24 → [5, 24] [R0 0]",
+            "8+5=13 → [3, 13] [R0 1]",
+            "8/5=8/5 → [3, 8/5] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "raycast",
+          "occlus": 2
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[3, 13] [R0 1]",
+            "[3, 8/5] [R0 1]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "detail_R2",
+          "cible": "3*8/5=24/5",
+          "verdict": 0
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 13]",
+            "[3, 8/5]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "3+13=16 → [16] [R0 0]",
+            "3*13=39 → [39] [R0 0]",
+            "13/3=13/3 → [13/3] [R0 0]",
+            "3+8/5=23/5 → [23/5] [R0 0]",
+            "3*8/5=24/5 → [24/5] [R2 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "raycast",
+          "occlus": 5
+        },
+        {
+          "step": 3,
+          "type": "backtrack_occlusion",
+          "restaures": [
+            "[3, 8, 24]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "detail_R2",
+          "cible": "24/8=3",
+          "verdict": 0
+        },
+        {
+          "step": 4,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3, 8, 24]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "8/3=8/3 → [24, 8/3] [R0 1]",
+            "24/8=3 → [3, 3] [R2 0]",
+            "24*3=72 → [8, 72] [R0 1]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "raycast",
+          "occlus": 1
+        },
+        {
+          "step": 4,
+          "type": "selection",
+          "gardes": [
+            "[24, 8/3] [R0 1]",
+            "[8, 72] [R0 1]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#2",
+      "arm": "S0",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 3, 4, 6]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "6/4=3/2 → [1, 3, 3/2] [uniforme 0]",
+            "4/3=4/3 → [1, 6, 4/3] [uniforme 1]",
+            "6*4=24 → [1, 3, 24] [uniforme 0]",
+            "3*4=12 → [1, 6, 12] [uniforme 0]",
+            "6-4=2 → [1, 3, 2] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 6, 4/3] [uniforme 1]",
+            "[1, 3, 3/2] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 6, 4/3]",
+            "[1, 3, 3/2]"
+          ],
+          "obtenus": 10,
+          "candidats": [
+            "1+6=7 → [4/3, 7] [uniforme 0]",
+            "1*6=6 → [4/3, 6] [uniforme 0]",
+            "1/6=1/6 → [4/3, 1/6] [uniforme 0]",
+            "6*4/3=8 → [1, 8] [uniforme 0]",
+            "6/4/3=9/2 → [1, 9/2] [uniforme 0]",
+            "1+3=4 → [3/2, 4] [uniforme 0]",
+            "1*3=3 → [3/2, 3] [uniforme 0]",
+            "3*3/2=9/2 → [1, 9/2] [uniforme 0]",
+            "3/3/2=2 → [1, 2] [uniforme 0]",
+            "1/3=1/3 → [3/2, 1/3] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[4/3, 7] [uniforme 0]",
+            "[4/3, 6] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[4/3, 7]",
+            "[4/3, 6]"
+          ],
+          "obtenus": 8,
+          "candidats": [
+            "4/3+7=25/3 → [25/3] [uniforme 0]",
+            "4/3*7=28/3 → [28/3] [uniforme 0]",
+            "7-4/3=17/3 → [17/3] [uniforme 0]",
+            "4/3/7=4/21 → [4/21] [uniforme 0]",
+            "4/3+6=22/3 → [22/3] [uniforme 0]",
+            "4/3*6=8 → [8] [uniforme 0]",
+            "6-4/3=14/3 → [14/3] [uniforme 0]",
+            "4/3/6=2/9 → [2/9] [uniforme 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#2",
+      "arm": "S1b",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 3, 4, 6]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "4*6=24 → [1, 3, 24] [R0 1]",
+            "3/1=3 → [4, 6, 3] [R0 1]",
+            "1/3=1/3 → [4, 6, 1/3] [R0 1]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 3, 24] [R0 1]",
+            "[4, 6, 3] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 3, 24]",
+            "[4, 6, 3]"
+          ],
+          "obtenus": 6,
+          "candidats": [
+            "1*24=24 → [3, 24] [R0 0]",
+            "3*24=72 → [1, 72] [R0 0]",
+            "1/3=1/3 → [24, 1/3] [R0 0]",
+            "4*6=24 → [3, 24] [R0 0]",
+            "6/4=3/2 → [3, 3/2] [R0 0]",
+            "4/3=4/3 → [6, 4/3] [R0 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "raycast",
+          "occlus": 6
+        },
+        {
+          "step": 2,
+          "type": "backtrack_occlusion",
+          "restaures": [
+            "[4, 6, 1/3]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[4, 6, 1/3]"
+          ],
+          "obtenus": 1,
+          "candidats": [
+            "6*4=24 → [1/3, 24] [R0 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "raycast",
+          "occlus": 1
+        }
+      ]
+    },
+    {
+      "instance": "difficile#3",
+      "arm": "S0",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 4, 5, 6]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "6/4=3/2 → [1, 5, 3/2] [uniforme 0]",
+            "5/4=5/4 → [1, 6, 5/4] [uniforme 0]",
+            "6-1=5 → [4, 5, 5] [uniforme 0]",
+            "4*6=24 → [1, 5, 24] [uniforme 0]",
+            "5-1=4 → [4, 6, 4] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 5, 3/2] [uniforme 0]",
+            "[1, 6, 5/4] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 3/2]",
+            "[1, 6, 5/4]"
+          ],
+          "obtenus": 4,
+          "candidats": [
+            "1+5=6 → [3/2, 6] [uniforme 0]",
+            "1*5=5 → [3/2, 5] [uniforme 0]",
+            "1+6=7 → [5/4, 7] [uniforme 0]",
+            "1*6=6 → [5/4, 6] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[3/2, 6] [uniforme 0]",
+            "[3/2, 5] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3/2, 6]",
+            "[3/2, 5]"
+          ],
+          "obtenus": 8,
+          "candidats": [
+            "3/2+6=15/2 → [15/2] [uniforme 0]",
+            "3/2-6=-9/2 → [-9/2] [uniforme 0]",
+            "3/2*6=9 → [9] [uniforme 0]",
+            "3/2/6=1/4 → [1/4] [uniforme 0]",
+            "3/2+5=13/2 → [13/2] [uniforme 0]",
+            "3/2-5=-7/2 → [-7/2] [uniforme 0]",
+            "3/2*5=15/2 → [15/2] [uniforme 0]",
+            "3/2/5=3/10 → [3/10] [uniforme 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#3",
+      "arm": "S1b",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 4, 5, 6]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "6/4=3/2 → [1, 5, 3/2] [R0 1]",
+            "5-1=4 → [4, 6, 4] [R0 1]",
+            "6*4=24 → [1, 5, 24] [R0 1]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 5, 3/2] [R0 1]",
+            "[4, 6, 4] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 3/2]",
+            "[4, 6, 4]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "1+5=6 → [3/2, 6] [R0 1]",
+            "5*3/2=15/2 → [1, 15/2] [R0 1]",
+            "4*6=24 → [4, 24] [R0 1]",
+            "6/4=3/2 → [4, 3/2] [R0 1]",
+            "4/6=2/3 → [4, 2/3] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[3/2, 6] [R0 1]",
+            "[1, 15/2] [R0 1]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[3/2, 6]",
+            "[1, 15/2]"
+          ],
+          "obtenus": 4,
+          "candidats": [
+            "3/2*6=9 → [9] [R0 1]",
+            "3/2+6=15/2 → [15/2] [R0 1]",
+            "1*15/2=15/2 → [15/2] [R0 1]",
+            "15/2-1=13/2 → [13/2] [R0 1]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "raycast",
+          "occlus": 4
+        },
+        {
+          "step": 3,
+          "type": "backtrack_occlusion",
+          "restaures": [
+            "[1, 5, 24]",
+            "[4, 24]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 24]",
+            "[4, 24]"
+          ],
+          "obtenus": 6,
+          "candidats": [
+            "24*1=24 → [5, 24] [R0 1]",
+            "1+5=6 → [24, 6] [R0 0]",
+            "24/5=24/5 → [1, 24/5] [R0 0]",
+            "24+4=28 → [28] [R0 0]",
+            "24-4=20 → [20] [R0 0]",
+            "24/4=6 → [6] [R0 0]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "raycast",
+          "occlus": 5
+        },
+        {
+          "step": 4,
+          "type": "selection",
+          "gardes": [
+            "[5, 24] [R0 1]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#4",
+      "arm": "S0",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 5, 5]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "5/5=1 → [1, 5, 1] [uniforme 0]",
+            "5-5=0 → [1, 5, 0] [uniforme 0]",
+            "5+5=10 → [1, 5, 10] [uniforme 0]",
+            "1*5=5 → [5, 5, 5] [uniforme 0]",
+            "1/5=1/5 → [5, 5, 1/5] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 5, 1] [uniforme 0]",
+            "[1, 5, 0] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 1]",
+            "[1, 5, 0]"
+          ],
+          "obtenus": 8,
+          "candidats": [
+            "1+5=6 → [1, 6] [uniforme 0]",
+            "5-1=4 → [1, 4] [uniforme 0]",
+            "1*5=5 → [1, 5] [uniforme 0]",
+            "1/5=1/5 → [1, 1/5] [uniforme 0]",
+            "1+5=6 → [0, 6] [uniforme 0]",
+            "5-1=4 → [0, 4] [uniforme 0]",
+            "1*5=5 → [0, 5] [uniforme 0]",
+            "1/5=1/5 → [0, 1/5] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[1, 6] [uniforme 0]",
+            "[1, 4] [uniforme 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 6]",
+            "[1, 4]"
+          ],
+          "obtenus": 10,
+          "candidats": [
+            "1+6=7 → [7] [uniforme 0]",
+            "1-6=-5 → [-5] [uniforme 0]",
+            "1*6=6 → [6] [uniforme 0]",
+            "6-1=5 → [5] [uniforme 0]",
+            "1/6=1/6 → [1/6] [uniforme 0]",
+            "1+4=5 → [5] [uniforme 0]",
+            "1-4=-3 → [-3] [uniforme 0]",
+            "1*4=4 → [4] [uniforme 0]",
+            "4-1=3 → [3] [uniforme 0]",
+            "1/4=1/4 → [1/4] [uniforme 0]"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "difficile#4",
+      "arm": "S1b",
+      "events": [
+        {
+          "step": 1,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 5, 5]"
+          ],
+          "obtenus": 3,
+          "candidats": [
+            "5+5=10 → [1, 5, 10] [R0 1]",
+            "5*5=25 → [1, 5, 25] [R0 1]",
+            "5/5=1 → [1, 5, 1] [R0 1]"
+          ]
+        },
+        {
+          "step": 1,
+          "type": "selection",
+          "gardes": [
+            "[1, 5, 10] [R0 1]",
+            "[1, 5, 25] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 10]",
+            "[1, 5, 25]"
+          ],
+          "obtenus": 6,
+          "candidats": [
+            "10*5=50 → [1, 50] [R0 1]",
+            "10/5=2 → [1, 2] [R0 1]",
+            "1/5=1/5 → [10, 1/5] [R0 1]",
+            "25/5=5 → [1, 5] [R0 1]",
+            "5*1=5 → [25, 5] [R0 1]",
+            "1/5=1/5 → [25, 1/5] [R0 1]"
+          ]
+        },
+        {
+          "step": 2,
+          "type": "selection",
+          "gardes": [
+            "[1, 50] [R0 1]",
+            "[1, 2] [R0 1]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 50]",
+            "[1, 2]"
+          ],
+          "obtenus": 6,
+          "candidats": [
+            "50-1=49 → [49] [R0 0]",
+            "50/1=50 → [50] [R0 0]",
+            "1/50=1/50 → [1/50] [R0 0]",
+            "1+2=3 → [3] [R0 0]",
+            "2/1=2 → [2] [R0 0]",
+            "1/2=1/2 → [1/2] [R0 0]"
+          ]
+        },
+        {
+          "step": 3,
+          "type": "raycast",
+          "occlus": 6
+        },
+        {
+          "step": 3,
+          "type": "backtrack_occlusion",
+          "restaures": [
+            "[1, 5, 1]",
+            "[10, 1/5]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "propose_eval",
+          "frontiere": [
+            "[1, 5, 1]",
+            "[10, 1/5]"
+          ],
+          "obtenus": 5,
+          "candidats": [
+            "5*1=5 → [1, 5] [R0 1]",
+            "5+1=6 → [1, 6] [R0 1]",
+            "1/5=1/5 → [1, 1/5] [R0 1]",
+            "10*1/5=2 → [2] [R0 1]",
+            "10+1/5=51/5 → [51/5] [R0 1]"
+          ]
+        },
+        {
+          "step": 4,
+          "type": "raycast",
+          "occlus": 2
+        },
+        {
+          "step": 4,
+          "type": "selection",
+          "gardes": [
+            "[1, 5] [R0 1]",
+            "[1, 6] [R0 1]"
+          ]
+        }
+      ]
+    }
+  ]
+}

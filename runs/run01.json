@@ -1,0 +1,318 @@
+{
+  "version": "0.2",
+  "date": "2026-08-01T22:17:49.229Z",
+  "terrain": "labyrinthe",
+  "preset": "eco",
+  "focale": "courte",
+  "egalise": true,
+  "temperature": 0.7,
+  "arms": [
+    "S0",
+    "S1b"
+  ],
+  "counts": {
+    "facile": 1,
+    "moyen": 1,
+    "difficile": 0
+  },
+  "results": [
+    {
+      "strate": "facile",
+      "idx": 0,
+      "data": {
+        "grid": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          3,
+          3
+        ],
+        "rows": [
+          "S...",
+          ".##.",
+          "....",
+          "##.G"
+        ]
+      },
+      "arm": "S0",
+      "success": false,
+      "dead": 0,
+      "motif": "budget_epuise",
+      "tokens": 4316,
+      "calls": 1
+    },
+    {
+      "strate": "facile",
+      "idx": 0,
+      "data": {
+        "grid": [
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            0,
+            0
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          3,
+          3
+        ],
+        "rows": [
+          "S...",
+          ".##.",
+          "....",
+          "##.G"
+        ]
+      },
+      "arm": "S1b",
+      "success": true,
+      "dead": 0,
+      "motif": "resolu_1er_tour",
+      "tokens": 4304,
+      "calls": 1
+    },
+    {
+      "strate": "moyen",
+      "idx": 0,
+      "data": {
+        "grid": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          4,
+          4
+        ],
+        "rows": [
+          "S.#..",
+          "..#..",
+          ".#...",
+          ".#.#.",
+          "...#G"
+        ]
+      },
+      "arm": "S0",
+      "success": false,
+      "dead": 0,
+      "motif": "budget_epuise",
+      "tokens": 4326,
+      "calls": 1
+    },
+    {
+      "strate": "moyen",
+      "idx": 0,
+      "data": {
+        "grid": [
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        ],
+        "start": [
+          0,
+          0
+        ],
+        "goal": [
+          4,
+          4
+        ],
+        "rows": [
+          "S.#..",
+          "..#..",
+          ".#...",
+          ".#.#.",
+          "...#G"
+        ]
+      },
+      "arm": "S1b",
+      "success": false,
+      "dead": 0,
+      "motif": "budget_epuise",
+      "tokens": 4316,
+      "calls": 1
+    }
+  ],
+  "traces": [
+    {
+      "instance": "facile#1",
+      "arm": "S0",
+      "events": [
+        {
+          "type": "propose",
+          "candidats": [
+            "BBDDBB → 5 pas valides, dist 1",
+            "BDBDBD → 1 pas valides, dist 5",
+            "BBDDBG → 5 pas valides, dist 1",
+            "BDDBBD → 1 pas valides, dist 5",
+            "BDDBBD → 1 pas valides, dist 5",
+            "BBDGBD → 4 pas valides, dist 4"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "facile#1",
+      "arm": "S1b",
+      "events": [
+        {
+          "type": "propose",
+          "candidats": [
+            "BBDDBB → 5 pas valides, dist 1",
+            "BDBDBD → 1 pas valides, dist 5",
+            "BBDDBD → 6 pas valides, dist 0",
+            "BDBDBB → 1 pas valides, dist 5"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "moyen#1",
+      "arm": "S0",
+      "events": [
+        {
+          "type": "propose",
+          "candidats": [
+            "BBBBDDDD → 6 pas valides, dist 2",
+            "BDBDDD → 2 pas valides, dist 6",
+            "BBDDBDD → 2 pas valides, dist 6",
+            "BDDBDD → 2 pas valides, dist 6",
+            "BBBDDD → 3 pas valides, dist 5",
+            "BBDBDD → 2 pas valides, dist 6"
+          ]
+        }
+      ]
+    },
+    {
+      "instance": "moyen#1",
+      "arm": "S1b",
+      "events": [
+        {
+          "type": "propose",
+          "candidats": [
+            "BBBBDDDD → 6 pas valides, dist 2",
+            "BDBDDD → 2 pas valides, dist 6",
+            "BBDDBBD → 2 pas valides, dist 6",
+            "BDDBDBD → 2 pas valides, dist 6"
+          ]
+        }
+      ]
+    }
+  ]
+}

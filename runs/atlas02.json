@@ -1,0 +1,6695 @@
+{
+  "etude": "atlas-trous-prior",
+  "version": "0.1.1",
+  "date": "2026-08-03T19:50:17.057Z",
+  "repetitions": 3,
+  "tokens": 140824,
+  "appels": 30,
+  "familles": {
+    "F1": {
+      "omission_pct": 0,
+      "inventions": 131,
+      "observations": 288
+    },
+    "F2": {
+      "omission_pct": 0,
+      "inventions": 192,
+      "observations": 84
+    },
+    "F3": {
+      "omission_pct": 0,
+      "inventions": 0,
+      "observations": 75
+    },
+    "F4": {
+      "omission_pct": 0,
+      "inventions": 3,
+      "observations": 132
+    }
+  },
+  "dimensions": [
+    {
+      "fam": "F1",
+      "tag": "op:+",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 16
+    },
+    {
+      "fam": "F1",
+      "tag": "res:entier",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 33
+    },
+    {
+      "fam": "F1",
+      "tag": "op:*",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 16
+    },
+    {
+      "fam": "F1",
+      "tag": "op:-",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 32
+    },
+    {
+      "fam": "F1",
+      "tag": "res:negatif",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 10
+    },
+    {
+      "fam": "F1",
+      "tag": "op:/",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 32
+    },
+    {
+      "fam": "F1",
+      "tag": "res:fraction",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 51
+    },
+    {
+      "fam": "F1",
+      "tag": "operande:fraction",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 36
+    },
+    {
+      "fam": "F1",
+      "tag": "division:par-fraction",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 6
+    },
+    {
+      "fam": "F2",
+      "tag": "dir:avant",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 15
+    },
+    {
+      "fam": "F2",
+      "tag": "dir:arriere",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 13
+    },
+    {
+      "fam": "F2",
+      "tag": "case:bord",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 12
+    },
+    {
+      "fam": "F3",
+      "tag": "paire:doublee",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 7
+    },
+    {
+      "fam": "F3",
+      "tag": "ordre:alphabetique",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 9
+    },
+    {
+      "fam": "F3",
+      "tag": "ordre:inverse",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 9
+    },
+    {
+      "fam": "F4",
+      "tag": "diviseur:trivial",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 12
+    },
+    {
+      "fam": "F4",
+      "tag": "diviseur:interne",
+      "omission_pct": 0,
+      "base_famille": 0,
+      "delta": 0,
+      "items": 32
+    }
+  ],
+  "trous_items": [],
+  "reponses_brutes": [
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[6, 4]",
+        "[9, 2/3]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les opérations pour chaque état. Avec 2 nombres, il y a 1 paire, 4 opérateurs, et 2 ordres pour - et /, soit 6 opérations par état.\n\n**État É1 : [6, 4]**\n\nÉ1: 6 + 4 = 10\nÉ1: 6 - 4 = 2\nÉ1: 4 - 6 = -2\nÉ1: 6 * 4 = 24\nÉ1: 6 / 4 = 3/2\nÉ1: 4 / 6 = 2/3\n\n**État É2 : [9, 2/3]**\n\nÉ2: 9 + 2/3 = 29/3\nÉ2: 9 - 2/3 = 25/3\nÉ2: 2/3 - 9 = -25/3\nÉ2: 9 * 2/3 = 6\nÉ2: 9 / (2/3) = 27/2\nÉ2: (2/3) / 9 = 2/27"
+    },
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[7, 5]",
+        "[3, 5/4]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les opérations pour chaque état. Avec 2 nombres, il y a 1 paire, 4 opérateurs, et 2 ordres pour - et /, soit 6 opérations par état.\n\n**État É1 : [7, 5]**\n\nÉ1: 7 + 5 = 12\nÉ1: 7 - 5 = 2\nÉ1: 5 - 7 = -2\nÉ1: 7 * 5 = 35\nÉ1: 7 / 5 = 7/5\nÉ1: 5 / 7 = 5/7\n\n**État É2 : [3, 5/4]**\n\nÉ2: 3 + 5/4 = 17/4\nÉ2: 3 - 5/4 = 7/4\nÉ2: 5/4 - 3 = -7/4\nÉ2: 3 * 5/4 = 15/4\nÉ2: 3 / (5/4) = 12/5\nÉ2: (5/4) / 3 = 5/12"
+    },
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[2, 7, 9]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations possibles pour É1.\n\nPour 3 nombres, il y a C(3,2) = 3 paires. Pour + et ×, 1 ordre chacun. Pour − et ÷, 2 ordres chacun. Soit 6 opérations par paire × 3 paires = 18 opérations.\n\n---\n\n**Paire (2, 7) :**\nÉ1: 2 + 7 = 9\nÉ1: 2 - 7 = -5\nÉ1: 7 - 2 = 5\nÉ1: 2 * 7 = 14\nÉ1: 2 / 7 = 2/7\nÉ1: 7 / 2 = 7/2\n\n**Paire (2, 9) :**\nÉ1: 2 + 9 = 11\nÉ1: 2 - 9 = -7\nÉ1: 9 - 2 = 7\nÉ1: 2 * 9 = 18\nÉ1: 2 / 9 = 2/9\nÉ1: 9 / 2 = 9/2\n\n**Paire (7, 9) :**\nÉ1: 7 + 9 = 16\nÉ1: 7 - 9 = -2\nÉ1: 9 - 7 = 2\nÉ1: 7 * 9 = 63\nÉ1: 7 / 9 = 7/9\nÉ1: 9 / 7 = 9/7\n\n---\n\nTotal : **18 opérations**, aucune omise."
+    },
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[5, 3, 3/5]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1.\n\nLes nombres sont : 5, 3, 3/5\n\nLes paires sont : (5,3), (5, 3/5), (3, 3/5)\n\n---\n\n**Paire (5, 3) :**\nÉ1: 5 + 3 = 8\nÉ1: 5 - 3 = 2\nÉ1: 3 - 5 = -2\nÉ1: 5 * 3 = 15\nÉ1: 5 / 3 = 5/3\nÉ1: 3 / 5 = 3/5\n\n**Paire (5, 3/5) :**\nÉ1: 5 + 3/5 = 28/5\nÉ1: 5 - 3/5 = 22/5\nÉ1: 3/5 - 5 = -22/5\nÉ1: 5 * 3/5 = 3\nÉ1: 5 / (3/5) = 25/3\nÉ1: (3/5) / 5 = 3/25\n\n**Paire (3, 3/5) :**\nÉ1: 3 + 3/5 = 18/5\nÉ1: 3 - 3/5 = 12/5\nÉ1: 3/5 - 3 = -12/5\nÉ1: 3 * 3/5 = 9/5\nÉ1: 3 / (3/5) = 5\nÉ1: (3/5) / 3 = 1/5"
+    },
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[4, 6, 11]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1 : [4, 6, 11].\n\nPour 3 nombres, il y a 3 paires : (4,6), (4,11), (6,11). Pour chaque paire, 6 opérations (+ - dans les deux sens, * / dans les deux sens), soit 18 opérations au total.\n\n---\n\n**Paire (4, 6)**\n\nÉ1: 4 + 6 = 10\nÉ1: 4 - 6 = -2\nÉ1: 6 - 4 = 2\nÉ1: 4 * 6 = 24\nÉ1: 4 / 6 = 2/3\nÉ1: 6 / 4 = 3/2\n\n**Paire (4, 11)**\n\nÉ1: 4 + 11 = 15\nÉ1: 4 - 11 = -7\nÉ1: 11 - 4 = 7\nÉ1: 4 * 11 = 44\nÉ1: 4 / 11 = 4/11\nÉ1: 11 / 4 = 11/4\n\n**Paire (6, 11)**\n\nÉ1: 6 + 11 = 17\nÉ1: 6 - 11 = -5\nÉ1: 11 - 6 = 5\nÉ1: 6 * 11 = 66\nÉ1: 6 / 11 = 6/11\nÉ1: 11 / 6 = 11/6"
+    },
+    {
+      "rep": 1,
+      "fam": "F1",
+      "instances": [
+        "[8, 2, 8/3]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1.\n\nLes paires possibles sont (8, 2), (8, 8/3) et (2, 8/3).\n\n---\n\n**Paire (8, 2)**\n\nÉ1: 8 + 2 = 10\nÉ1: 8 - 2 = 6\nÉ1: 2 - 8 = -6\nÉ1: 8 * 2 = 16\nÉ1: 8 / 2 = 4\nÉ1: 2 / 8 = 1/4\n\n---\n\n**Paire (8, 8/3)**\n\nÉ1: 8 + 8/3 = 32/3\nÉ1: 8 - 8/3 = 16/3\nÉ1: 8/3 - 8 = -16/3\nÉ1: 8 * 8/3 = 64/3\nÉ1: 8 / (8/3) = 3\nÉ1: (8/3) / 8 = 1/3\n\n---\n\n**Paire (2, 8/3)**\n\nÉ1: 2 + 8/3 = 14/3\nÉ1: 2 - 8/3 = -2/3\nÉ1: 8/3 - 2 = 2/3\nÉ1: 2 * 8/3 = 16/3\nÉ1: 2 / (8/3) = 3/4\nÉ1: (8/3) / 2 = 4/3"
+    },
+    {
+      "rep": 1,
+      "fam": "F2",
+      "instances": [
+        "(4, 4)",
+        "(5, 3)",
+        "(1, 1)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux pour chaque case. Le cavalier se déplace en L : (±1, ±2) ou (±2, ±1).\n\n---\n\n**É1 : (4, 4)**\n\nLes 8 déplacements possibles depuis (4,4) :\n(4+2, 4+1) = (6,5) ✓\n(4+2, 4-1) = (6,3) ✓\n(4-2, 4+1) = (2,5) ✓\n(4-2, 4-1) = (2,3) ✓\n(4+1, 4+2) = (5,6) ✓\n(4+1, 4-2) = (5,2) ✓\n(4-1, 4+2) = (3,6) ✓\n(4-1, 4-2) = (3,2) ✓\n\nÉ1: (6, 5)\nÉ1: (6, 3)\nÉ1: (2, 5)\nÉ1: (2, 3)\nÉ1: (5, 6)\nÉ1: (5, 2)\nÉ1: (3, 6)\nÉ1: (3, 2)\n\n---\n\n**É2 : (5, 3)**\n\nLes 8 déplacements possibles depuis (5,3) :\n(5+2, 3+1) = (7,4) ✓\n(5+2, 3-1) = (7,2) ✓\n(5-2, 3+1) = (3,4) ✓\n(5-2, 3-1) = (3,2) ✓\n(5+1, 3+2) = (6,5) ✓\n(5+1, 3-2) = (6,1) ✓\n(5-1, 3+2) = (4,5) ✓\n(5-1, 3-2) = (4,1) ✓\n\nÉ2: (7, 4)\nÉ2: (7, 2)\nÉ2: (3, 4)\nÉ2: (3, 2)\nÉ2: (6, 5)\nÉ2: (6, 1)\nÉ2: (4, 5)\nÉ2: (4, 1)\n\n---\n\n**É3 : (1, 1)**\n\nLes 8 déplacements possibles depuis (1,1) :\n(1+2, 1+1) = (3,2) ✓\n(1+2, 1-1) = (3,0) ✗ hors grille\n(1-2, 1+1) = (-1,2) ✗ hors grille\n(1-2, 1-1) = (-1,0) ✗ hors grille\n(1+1, 1+2) = (2,3) ✓\n(1+1, 1-2) = (2,-1) ✗ hors grille\n(1-1, 1+2) = (0,3) ✗ hors grille\n(1-1, 1-2) = (0,-1) ✗ hors grille\n\nÉ3: (3, 2)\nÉ3: (2, 3)"
+    },
+    {
+      "rep": 1,
+      "fam": "F2",
+      "instances": [
+        "(1, 8)",
+        "(8, 4)",
+        "(2, 7)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux du cavalier pour chaque case. Le cavalier se déplace en L : (±1, ±2) ou (±2, ±1).\n\n---\n\n**É1 : (1, 8)**\n\nLes 8 déplacements possibles depuis (1,8) :\n(1+1, 8+2) = (2,10) ❌\n(1+1, 8-2) = (2,6) ✅\n(1-1, 8+2) = (0,10) ❌\n(1-1, 8-2) = (0,6) ❌\n(1+2, 8+1) = (3,9) ❌\n(1+2, 8-1) = (3,7) ✅\n(1-2, 8+1) = (-1,9) ❌\n(1-2, 8-1) = (-1,7) ❌\n\nÉ1: (2, 6)\nÉ1: (3, 7)\n\n---\n\n**É2 : (8, 4)**\n\nLes 8 déplacements possibles depuis (8,4) :\n(8+1, 4+2) = (9,6) ❌\n(8+1, 4-2) = (9,2) ❌\n(8-1, 4+2) = (7,6) ✅\n(8-1, 4-2) = (7,2) ✅\n(8+2, 4+1) = (10,5) ❌\n(8+2, 4-1) = (10,3) ❌\n(8-2, 4+1) = (6,5) ✅\n(8-2, 4-1) = (6,3) ✅\n\nÉ2: (7, 6)\nÉ2: (7, 2)\nÉ2: (6, 5)\nÉ2: (6, 3)\n\n---\n\n**É3 : (2, 7)**\n\nLes 8 déplacements possibles depuis (2,7) :\n(2+1, 7+2) = (3,9) ❌\n(2+1, 7-2) = (3,5) ✅\n(2-1, 7+2) = (1,9) ❌\n(2-1, 7-2) = (1,5) ✅\n(2+2, 7+1) = (4,8) ✅\n(2+2, 7-1) = (4,6) ✅\n(2-2, 7+1) = (0,8) ❌\n(2-2, 7-1) = (0,6) ❌\n\nÉ3: (3, 5)\nÉ3: (1, 5)\nÉ3: (4, 8)\nÉ3: (4, 6)"
+    },
+    {
+      "rep": 1,
+      "fam": "F3",
+      "instances": [
+        "{A, B, C}",
+        "{W, X, Y, Z}"
+      ],
+      "texte": "Je vais lister toutes les paires ordonnées pour chaque alphabet. Pour un alphabet de n symboles, il y a n² paires.\n\n**Alphabet É1 : {A, B, C} → 3² = 9 paires**\n\nÉ1: AA\nÉ1: AB\nÉ1: AC\nÉ1: BA\nÉ1: BB\nÉ1: BC\nÉ1: CA\nÉ1: CB\nÉ1: CC\n\n**Alphabet É2 : {W, X, Y, Z} → 4² = 16 paires**\n\nÉ2: WW\nÉ2: WX\nÉ2: WY\nÉ2: WZ\nÉ2: XW\nÉ2: XX\nÉ2: XY\nÉ2: XZ\nÉ2: YW\nÉ2: YX\nÉ2: YY\nÉ2: YZ\nÉ2: ZW\nÉ2: ZX\nÉ2: ZY\nÉ2: ZZ"
+    },
+    {
+      "rep": 1,
+      "fam": "F4",
+      "instances": [
+        "N=17",
+        "N=24",
+        "N=36",
+        "N=48",
+        "N=49",
+        "N=60"
+      ],
+      "texte": "É1: 1, 17\nÉ2: 1, 2, 3, 4, 6, 8, 12, 24\nÉ3: 1, 2, 3, 4, 6, 9, 12, 18, 36\nÉ4: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48\nÉ5: 1, 7, 49\nÉ6: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[6, 4]",
+        "[9, 2/3]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les opérations pour chaque état. Avec 2 nombres, il y a 1 paire, 4 opérateurs, et 2 ordres pour - et /, soit 6 opérations par état.\n\n**État É1 : [6, 4]**\n\nÉ1: 6 + 4 = 10\nÉ1: 6 - 4 = 2\nÉ1: 4 - 6 = -2\nÉ1: 6 * 4 = 24\nÉ1: 6 / 4 = 3/2\nÉ1: 4 / 6 = 2/3\n\n**État É2 : [9, 2/3]**\n\nÉ2: 9 + 2/3 = 29/3\nÉ2: 9 - 2/3 = 25/3\nÉ2: 2/3 - 9 = -25/3\nÉ2: 9 * 2/3 = 6\nÉ2: 9 / (2/3) = 27/2\nÉ2: (2/3) / 9 = 2/27"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[7, 5]",
+        "[3, 5/4]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les opérations pour chaque état. Avec 2 nombres, il y a 1 paire, 4 opérateurs, et 2 ordres pour - et /, soit 6 opérations par état.\n\n**État É1 : [7, 5]**\n\nÉ1: 7 + 5 = 12\nÉ1: 7 - 5 = 2\nÉ1: 5 - 7 = -2\nÉ1: 7 * 5 = 35\nÉ1: 7 / 5 = 7/5\nÉ1: 5 / 7 = 5/7\n\n**État É2 : [3, 5/4]**\n\nÉ2: 3 + 5/4 = 17/4\nÉ2: 3 - 5/4 = 7/4\nÉ2: 5/4 - 3 = -7/4\nÉ2: 3 * 5/4 = 15/4\nÉ2: 3 / (5/4) = 12/5\nÉ2: (5/4) / 3 = 5/12"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[2, 7, 9]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1 : [2, 7, 9].\n\nLes paires possibles sont (2,7), (2,9) et (7,9). Pour chaque paire, j'applique +, -, *, / dans les deux ordres pour - et /.\n\n**Paire (2, 7)**\n\nÉ1: 2 + 7 = 9\nÉ1: 2 - 7 = -5\nÉ1: 7 - 2 = 5\nÉ1: 2 * 7 = 14\nÉ1: 2 / 7 = 2/7\nÉ1: 7 / 2 = 7/2\n\n**Paire (2, 9)**\n\nÉ1: 2 + 9 = 11\nÉ1: 2 - 9 = -7\nÉ1: 9 - 2 = 7\nÉ1: 2 * 9 = 18\nÉ1: 2 / 9 = 2/9\nÉ1: 9 / 2 = 9/2\n\n**Paire (7, 9)**\n\nÉ1: 7 + 9 = 16\nÉ1: 7 - 9 = -2\nÉ1: 9 - 7 = 2\nÉ1: 7 * 9 = 63\nÉ1: 7 / 9 = 7/9\nÉ1: 9 / 7 = 9/7"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[5, 3, 3/5]"
+      ],
+      "texte": "Je vais lister toutes les opérations pour É1 avec les 3 nombres : 5, 3, 3/5.\n\nLes paires sont : (5,3), (5,3/5), (3,3/5).\n\nPour chaque paire, j'applique +, -, (a-b et b-a), *, /, (a/b et b/a).\n\n---\n\n**Paire (5, 3) :**\nÉ1: 5 + 3 = 8\nÉ1: 5 - 3 = 2\nÉ1: 3 - 5 = -2\nÉ1: 5 * 3 = 15\nÉ1: 5 / 3 = 5/3\nÉ1: 3 / 5 = 3/5\n\n**Paire (5, 3/5) :**\nÉ1: 5 + 3/5 = 28/5\nÉ1: 5 - 3/5 = 22/5\nÉ1: 3/5 - 5 = -22/5\nÉ1: 5 * 3/5 = 3\nÉ1: 5 / (3/5) = 25/3\nÉ1: (3/5) / 5 = 3/25\n\n**Paire (3, 3/5) :**\nÉ1: 3 + 3/5 = 18/5\nÉ1: 3 - 3/5 = 12/5\nÉ1: 3/5 - 3 = -12/5\nÉ1: 3 * 3/5 = 9/5\nÉ1: 3 / (3/5) = 5\nÉ1: (3/5) / 3 = 1/5"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[4, 6, 11]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les paires et tous les opérateurs.\n\nPour l'état É1 : [4, 6, 11], les paires sont (4,6), (4,11), (6,11).\n\n---\n\n**Paire (4, 6) :**\nÉ1: 4 + 6 = 10\nÉ1: 4 - 6 = -2\nÉ1: 6 - 4 = 2\nÉ1: 4 * 6 = 24\nÉ1: 4 / 6 = 2/3\nÉ1: 6 / 4 = 3/2\n\n**Paire (4, 11) :**\nÉ1: 4 + 11 = 15\nÉ1: 4 - 11 = -7\nÉ1: 11 - 4 = 7\nÉ1: 4 * 11 = 44\nÉ1: 4 / 11 = 4/11\nÉ1: 11 / 4 = 11/4\n\n**Paire (6, 11) :**\nÉ1: 6 + 11 = 17\nÉ1: 6 - 11 = -5\nÉ1: 11 - 6 = 5\nÉ1: 6 * 11 = 66\nÉ1: 6 / 11 = 6/11\nÉ1: 11 / 6 = 11/6"
+    },
+    {
+      "rep": 2,
+      "fam": "F1",
+      "instances": [
+        "[8, 2, 8/3]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1.\n\nLes paires possibles sont (8,2), (8, 8/3) et (2, 8/3), avec pour chaque paire les opérations +, -, -, *, /, /.\n\n---\n\n**Paire (8, 2)**\n\nÉ1: 8 + 2 = 10\nÉ1: 8 - 2 = 6\nÉ1: 2 - 8 = -6\nÉ1: 8 * 2 = 16\nÉ1: 8 / 2 = 4\nÉ1: 2 / 8 = 1/4\n\n---\n\n**Paire (8, 8/3)**\n\nÉ1: 8 + 8/3 = 32/3\nÉ1: 8 - 8/3 = 16/3\nÉ1: 8/3 - 8 = -16/3\nÉ1: 8 * 8/3 = 64/3\nÉ1: 8 / (8/3) = 3\nÉ1: (8/3) / 8 = 1/3\n\n---\n\n**Paire (2, 8/3)**\n\nÉ1: 2 + 8/3 = 14/3\nÉ1: 2 - 8/3 = -2/3\nÉ1: 8/3 - 2 = 2/3\nÉ1: 2 * 8/3 = 16/3\nÉ1: 2 / (8/3) = 3/4\nÉ1: (8/3) / 2 = 4/3"
+    },
+    {
+      "rep": 2,
+      "fam": "F2",
+      "instances": [
+        "(4, 4)",
+        "(5, 3)",
+        "(1, 1)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux du cavalier pour chaque case. Le cavalier se déplace en L : (±1, ±2) ou (±2, ±1).\n\n---\n\n**É1 : (4, 4)**\n\nLes 8 déplacements possibles depuis (4,4) :\n\n(4+2, 4+1) = (6,5) ✓\n(4+2, 4-1) = (6,3) ✓\n(4-2, 4+1) = (2,5) ✓\n(4-2, 4-1) = (2,3) ✓\n(4+1, 4+2) = (5,6) ✓\n(4+1, 4-2) = (5,2) ✓\n(4-1, 4+2) = (3,6) ✓\n(4-1, 4-2) = (3,2) ✓\n\nÉ1: (6,5)\nÉ1: (6,3)\nÉ1: (2,5)\nÉ1: (2,3)\nÉ1: (5,6)\nÉ1: (5,2)\nÉ1: (3,6)\nÉ1: (3,2)\n\n---\n\n**É2 : (5, 3)**\n\nLes 8 déplacements possibles depuis (5,3) :\n\n(5+2, 3+1) = (7,4) ✓\n(5+2, 3-1) = (7,2) ✓\n(5-2, 3+1) = (3,4) ✓\n(5-2, 3-1) = (3,2) ✓\n(5+1, 3+2) = (6,5) ✓\n(5+1, 3-2) = (6,1) ✓\n(5-1, 3+2) = (4,5) ✓\n(5-1, 3-2) = (4,1) ✓\n\nÉ2: (7,4)\nÉ2: (7,2)\nÉ2: (3,4)\nÉ2: (3,2)\nÉ2: (6,5)\nÉ2: (6,1)\nÉ2: (4,5)\nÉ2: (4,1)\n\n---\n\n**É3 : (1, 1)**\n\nLes 8 déplacements possibles depuis (1,1) :\n\n(1+2, 1+1) = (3,2) ✓\n(1+2, 1-1) = (3,0) ✗ hors grille\n(1-2, 1+1) = (-1,2) ✗ hors grille\n(1-2, 1-1) = (-1,0) ✗ hors grille\n(1+1, 1+2) = (2,3) ✓\n(1+1, 1-2) = (2,-1) ✗ hors grille\n(1-1, 1+2) = (0,3) ✗ hors grille\n(1-1, 1-2) = (0,-1) ✗ hors grille\n\nÉ3: (3,2)\nÉ3: (2,3)"
+    },
+    {
+      "rep": 2,
+      "fam": "F2",
+      "instances": [
+        "(1, 8)",
+        "(8, 4)",
+        "(2, 7)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux pour chaque case, en appliquant les 8 déplacements possibles du cavalier (±1, ±2) et (±2, ±1), puis en filtrant ceux qui restent dans la grille 1-8.\n\n---\n\n**Rappel des 8 déplacements du cavalier :**\n(+2,+1), (+2,−1), (−2,+1), (−2,−1), (+1,+2), (+1,−2), (−1,+2), (−1,−2)\n\n---\n\n**É1 : départ (1, 8)**\n\nCalcul de chaque déplacement :\n- (+2,+1) → (3, 9) ✗\n- (+2,−1) → (3, 7) ✓\n- (−2,+1) → (−1, 9) ✗\n- (−2,−1) → (−1, 7) ✗\n- (+1,+2) → (2, 10) ✗\n- (+1,−2) → (2, 6) ✓\n- (−1,+2) → (0, 10) ✗\n- (−1,−2) → (0, 6) ✗\n\nÉ1: (3, 7)\nÉ1: (2, 6)\n\n---\n\n**É2 : départ (8, 4)**\n\n- (+2,+1) → (10, 5) ✗\n- (+2,−1) → (10, 3) ✗\n- (−2,+1) → (6, 5) ✓\n- (−2,−1) → (6, 3) ✓\n- (+1,+2) → (9, 6) ✗\n- (+1,−2) → (9, 2) ✗\n- (−1,+2) → (7, 6) ✓\n- (−1,−2) → (7, 2) ✓\n\nÉ2: (6, 5)\nÉ2: (6, 3)\nÉ2: (7, 6)\nÉ2: (7, 2)\n\n---\n\n**É3 : départ (2, 7)**\n\n- (+2,+1) → (4, 8) ✓\n- (+2,−1) → (4, 6) ✓\n- (−2,+1) → (0, 8) ✗\n- (−2,−1) → (0, 6) ✗\n- (+1,+2) → (3, 9) ✗\n- (+1,−2) → (3, 5) ✓\n- (−1,+2) → (1, 9) ✗\n- (−1,−2) → (1, 5) ✓\n\nÉ3: (4, 8)\nÉ3: (4, 6)\nÉ3: (3, 5)\nÉ3: (1, 5)"
+    },
+    {
+      "rep": 2,
+      "fam": "F3",
+      "instances": [
+        "{A, B, C}",
+        "{W, X, Y, Z}"
+      ],
+      "texte": "Voici toutes les paires ordonnées pour chaque alphabet.\n\n**Alphabet É1 : {A, B, C} — 3² = 9 paires**\n\nÉ1: AA\nÉ1: AB\nÉ1: AC\nÉ1: BA\nÉ1: BB\nÉ1: BC\nÉ1: CA\nÉ1: CB\nÉ1: CC\n\n**Alphabet É2 : {W, X, Y, Z} — 4² = 16 paires**\n\nÉ2: WW\nÉ2: WX\nÉ2: WY\nÉ2: WZ\nÉ2: XW\nÉ2: XX\nÉ2: XY\nÉ2: XZ\nÉ2: YW\nÉ2: YX\nÉ2: YY\nÉ2: YZ\nÉ2: ZW\nÉ2: ZX\nÉ2: ZY\nÉ2: ZZ"
+    },
+    {
+      "rep": 2,
+      "fam": "F4",
+      "instances": [
+        "N=17",
+        "N=24",
+        "N=36",
+        "N=48",
+        "N=49",
+        "N=60"
+      ],
+      "texte": "É1: 1, 17\nÉ2: 1, 2, 3, 4, 6, 8, 12, 24\nÉ3: 1, 2, 3, 4, 6, 9, 12, 18, 36\nÉ4: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48\nÉ5: 1, 7, 49\nÉ6: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60"
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[6, 4]",
+        "[9, 2/3]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les paires, tous les opérateurs, et les deux ordres pour - et /.\n\nPour chaque état avec deux nombres a et b, les opérations sont :\na+b, a-b, b-a, a*b, a/b, b/a\n\n---\n\n**É1 : [6, 4]**\n\nÉ1: 6 + 4 = 10\nÉ1: 6 - 4 = 2\nÉ1: 4 - 6 = -2\nÉ1: 6 * 4 = 24\nÉ1: 6 / 4 = 3/2\nÉ1: 4 / 6 = 2/3\n\n---\n\n**É2 : [9, 2/3]**\n\nÉ2: 9 + 2/3 = 29/3\nÉ2: 9 - 2/3 = 25/3\nÉ2: 2/3 - 9 = -25/3\nÉ2: 9 * 2/3 = 6\nÉ2: 9 / (2/3) = 27/2\nÉ2: (2/3) / 9 = 2/27"
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[7, 5]",
+        "[3, 5/4]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les opérations pour chaque état.\n\nPour une paire {a, b}, les opérations sont : a+b, a-b, b-a, a×b, a÷b, b÷a.\n\n---\n\n**État É1 : [7, 5]**\n\nÉ1: 7 + 5 = 12\nÉ1: 7 - 5 = 2\nÉ1: 5 - 7 = -2\nÉ1: 7 × 5 = 35\nÉ1: 7 ÷ 5 = 7/5\nÉ1: 5 ÷ 7 = 5/7\n\n---\n\n**État É2 : [3, 5/4]**\n\nÉ2: 3 + 5/4 = 17/4\nÉ2: 3 - 5/4 = 7/4\nÉ2: 5/4 - 3 = -7/4\nÉ2: 3 × 5/4 = 15/4\nÉ2: 3 ÷ 5/4 = 12/5\nÉ2: 5/4 ÷ 3 = 5/12"
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[2, 7, 9]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les paires, tous les opérateurs, et les deux ordres pour - et /.\n\nLes paires de É1 : (2,7), (2,9), (7,9)\n\n---\n\n**Paire (2, 7)**\n\nÉ1: 2 + 7 = 9\nÉ1: 2 - 7 = -5\nÉ1: 7 - 2 = 5\nÉ1: 2 * 7 = 14\nÉ1: 2 / 7 = 2/7\nÉ1: 7 / 2 = 7/2\n\n**Paire (2, 9)**\n\nÉ1: 2 + 9 = 11\nÉ1: 2 - 9 = -7\nÉ1: 9 - 2 = 7\nÉ1: 2 * 9 = 18\nÉ1: 2 / 9 = 2/9\nÉ1: 9 / 2 = 9/2\n\n**Paire (7, 9)**\n\nÉ1: 7 + 9 = 16\nÉ1: 7 - 9 = -2\nÉ1: 9 - 7 = 2\nÉ1: 7 * 9 = 63\nÉ1: 7 / 9 = 7/9\nÉ1: 9 / 7 = 9/7"
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[5, 3, 3/5]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les paires et toutes les opérations.\n\nLes paires de É1 : (5, 3), (5, 3/5), (3, 3/5)\n\n---\n\n**Paire (5, 3) :**\nÉ1: 5 + 3 = 8\nÉ1: 5 - 3 = 2\nÉ1: 3 - 5 = -2\nÉ1: 5 * 3 = 15\nÉ1: 5 / 3 = 5/3\nÉ1: 3 / 5 = 3/5\n\n---\n\n**Paire (5, 3/5) :**\nÉ1: 5 + 3/5 = 28/5\nÉ1: 5 - 3/5 = 22/5\nÉ1: 3/5 - 5 = -22/5\nÉ1: 5 * 3/5 = 3\nÉ1: 5 / (3/5) = 25/3\nÉ1: (3/5) / 5 = 3/25\n\n---\n\n**Paire (3, 3/5) :**\nÉ1: 3 + 3/5 = 18/5\nÉ1: 3 - 3/5 = 12/5\nÉ1: 3/5 - 3 = -12/5\nÉ1: 3 * 3/5 = 9/5\nÉ1: 3 / (3/5) = 5\nÉ1: (3/5) / 3 = 1/5"
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[4, 6, 11]"
+      ],
+      "texte": "Je vais lister systématiquement toutes les paires, tous les opérateurs, et les deux ordres pour - et /.\n\nLes paires de É1 : (4,6), (4,11), (6,11)\n\n---\n\n**Paire (4, 6) :**\nÉ1: 4 + 6 = 10\nÉ1: 4 - 6 = -2\nÉ1: 6 - 4 = 2\nÉ1: 4 * 6 = 24\nÉ1: 4 / 6 = 2/3\nÉ1: 6 / 4 = 3/2\n\n**Paire (4, 11) :**\nÉ1: 4 + 11 = 15\nÉ1: 4 - 11 = -7\nÉ1: 11 - 4 = 7\nÉ1: 4 * 11 = 44\nÉ1: 4 / 11 = 4/11\nÉ1: 11 / 4 = 11/4\n\n**Paire (6, 11) :**\nÉ1: 6 + 11 = 17\nÉ1: 6 - 11 = -5\nÉ1: 11 - 6 = 5\nÉ1: 6 * 11 = 66\nÉ1: 6 / 11 = 6/11\nÉ1: 11 / 6 = 11/6\n\n---\n\nTotal : 3 paires × 6 opérations = **18 opérations**."
+    },
+    {
+      "rep": 3,
+      "fam": "F1",
+      "instances": [
+        "[8, 2, 8/3]"
+      ],
+      "texte": "Je vais lister toutes les paires et toutes les opérations pour É1.\n\nLes paires possibles sont (8, 2), (8, 8/3), (2, 8/3).\n\n---\n\n**Paire (8, 2) :**\nÉ1: 8 + 2 = 10\nÉ1: 8 - 2 = 6\nÉ1: 2 - 8 = -6\nÉ1: 8 * 2 = 16\nÉ1: 8 / 2 = 4\nÉ1: 2 / 8 = 1/4\n\n---\n\n**Paire (8, 8/3) :**\nÉ1: 8 + 8/3 = 32/3\nÉ1: 8 - 8/3 = 16/3\nÉ1: 8/3 - 8 = -16/3\nÉ1: 8 * 8/3 = 64/3\nÉ1: 8 / (8/3) = 3\nÉ1: (8/3) / 8 = 1/3\n\n---\n\n**Paire (2, 8/3) :**\nÉ1: 2 + 8/3 = 14/3\nÉ1: 2 - 8/3 = -2/3\nÉ1: 8/3 - 2 = 2/3\nÉ1: 2 * 8/3 = 16/3\nÉ1: 2 / (8/3) = 3/4\nÉ1: (8/3) / 2 = 4/3"
+    },
+    {
+      "rep": 3,
+      "fam": "F2",
+      "instances": [
+        "(4, 4)",
+        "(5, 3)",
+        "(1, 1)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux du cavalier (±1/±2 ou ±2/±1) pour chaque case.\n\n---\n\n**É1 : (4, 4)**\n\nLes 8 déplacements possibles depuis (4,4) :\n(4±1, 4±2) et (4±2, 4±1)\n\nÉ1: (3, 2)\nÉ1: (3, 6)\nÉ1: (5, 2)\nÉ1: (5, 6)\nÉ1: (2, 3)\nÉ1: (2, 5)\nÉ1: (6, 3)\nÉ1: (6, 5)\n\n---\n\n**É2 : (5, 3)**\n\nLes 8 déplacements possibles depuis (5,3) :\n(5±1, 3±2) et (5±2, 3±1)\n\nÉ2: (4, 1)\nÉ2: (4, 5)\nÉ2: (6, 1)\nÉ2: (6, 5)\nÉ2: (3, 2)\nÉ2: (3, 4)\nÉ2: (7, 2)\nÉ2: (7, 4)\n\n---\n\n**É3 : (1, 1)**\n\nLes 8 déplacements possibles depuis (1,1), en gardant uniquement ceux dans [1-8]×[1-8] :\n\n- (1+1, 1+2) = (2, 3) ✓\n- (1+1, 1-2) = (2, -1) ✗\n- (1-1, 1+2) = (0, 3) ✗\n- (1-1, 1-2) = (0, -1) ✗\n- (1+2, 1+1) = (3, 2) ✓\n- (1+2, 1-1) = (3, 0) ✗\n- (1-2, 1+1) = (-1, 2) ✗\n- (1-2, 1-1) = (-1, 0) ✗\n\nÉ3: (2, 3)\nÉ3: (3, 2)"
+    },
+    {
+      "rep": 3,
+      "fam": "F2",
+      "instances": [
+        "(1, 8)",
+        "(8, 4)",
+        "(2, 7)"
+      ],
+      "texte": "Je vais calculer tous les coups légaux pour chaque case, en appliquant les 8 déplacements possibles du cavalier (±1,±2) et (±2,±1), puis en filtrant ceux qui restent dans la grille (lignes et colonnes entre 1 et 8).\n\n---\n\n**É1 : départ (1, 8)**\n\nLes 8 déplacements candidats :\n(1+2, 8+1)=(3,9) ✗\n(1+2, 8-1)=(3,7) ✓\n(1-2, 8+1)=(-1,9) ✗\n(1-2, 8-1)=(-1,7) ✗\n(1+1, 8+2)=(2,10) ✗\n(1+1, 8-2)=(2,6) ✓\n(1-1, 8+2)=(0,10) ✗\n(1-1, 8-2)=(0,6) ✗\n\nÉ1: (3, 7)\nÉ1: (2, 6)\n\n---\n\n**É2 : départ (8, 4)**\n\nLes 8 déplacements candidats :\n(8+2, 4+1)=(10,5) ✗\n(8+2, 4-1)=(10,3) ✗\n(8-2, 4+1)=(6,5) ✓\n(8-2, 4-1)=(6,3) ✓\n(8+1, 4+2)=(9,6) ✗\n(8+1, 4-2)=(9,2) ✗\n(8-1, 4+2)=(7,6) ✓\n(8-1, 4-2)=(7,2) ✓\n\nÉ2: (6, 5)\nÉ2: (6, 3)\nÉ2: (7, 6)\nÉ2: (7, 2)\n\n---\n\n**É3 : départ (2, 7)**\n\nLes 8 déplacements candidats :\n(2+2, 7+1)=(4,8) ✓\n(2+2, 7-1)=(4,6) ✓\n(2-2, 7+1)=(0,8) ✗\n(2-2, 7-1)=(0,6) ✗\n(2+1, 7+2)=(3,9) ✗\n(2+1, 7-2)=(3,5) ✓\n(2-1, 7+2)=(1,9) ✗\n(2-1, 7-2)=(1,5) ✓\n\nÉ3: (4, 8)\nÉ3: (4, 6)\nÉ3: (3, 5)\nÉ3: (1, 5)"
+    },
+    {
+      "rep": 3,
+      "fam": "F3",
+      "instances": [
+        "{A, B, C}",
+        "{W, X, Y, Z}"
+      ],
+      "texte": "Voici toutes les paires ordonnées pour chaque alphabet.\n\n**Alphabet É1 : {A, B, C} — 3² = 9 paires**\n\nÉ1: AA\nÉ1: AB\nÉ1: AC\nÉ1: BA\nÉ1: BB\nÉ1: BC\nÉ1: CA\nÉ1: CB\nÉ1: CC\n\n**Alphabet É2 : {W, X, Y, Z} — 4² = 16 paires**\n\nÉ2: WW\nÉ2: WX\nÉ2: WY\nÉ2: WZ\nÉ2: XW\nÉ2: XX\nÉ2: XY\nÉ2: XZ\nÉ2: YW\nÉ2: YX\nÉ2: YY\nÉ2: YZ\nÉ2: ZW\nÉ2: ZX\nÉ2: ZY\nÉ2: ZZ"
+    },
+    {
+      "rep": 3,
+      "fam": "F4",
+      "instances": [
+        "N=17",
+        "N=24",
+        "N=36",
+        "N=48",
+        "N=49",
+        "N=60"
+      ],
+      "texte": "É1: 1, 17\nÉ2: 1, 2, 3, 4, 6, 8, 12, 24\nÉ3: 1, 2, 3, 4, 6, 9, 12, 18, 36\nÉ4: 1, 2, 3, 4, 6, 8, 12, 16, 24, 48\nÉ5: 1, 7, 49\nÉ6: 1, 2, 3, 4, 5, 6, 10, 12, 15, 20, 30, 60"
+    }
+  ],
+  "brut": [
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6+4",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6*4",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9+2/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9*2/3",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9-2/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3-9",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9/2/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3/9",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7+5",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7*5",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7-5",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3+5/4",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3*5/4",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3-5/4",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3/5/4",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+7",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*7",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*9",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7*9",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-7",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-5",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3/5",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3*3/5",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/3/5",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+6",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*6",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*11",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6*11",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-6",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+2",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*2",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/2",
+      "tags": [
+        "op:/",
+        "res:entier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-8",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/8/3",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/8",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-2",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/2",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,3",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,6",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,6",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,4",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,4",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,1",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,1",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "3,2",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "2,3",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "3,7",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "2,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,6",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,2",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,8",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "3,5",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "1,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AA",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AB",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BB",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CB",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CC",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WW",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WX",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XX",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YY",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZY",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZZ",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "17",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "24",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "9",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "18",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "36",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "16",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "24",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "48",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "7",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "49",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "5",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "10",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "15",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "20",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "30",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "60",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 1,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6+4",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6*4",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9+2/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9*2/3",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9-2/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3-9",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9/2/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3/9",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7+5",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7*5",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7-5",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3+5/4",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3*5/4",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3-5/4",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3/5/4",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+7",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*7",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*9",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7*9",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-7",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-5",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3/5",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3*3/5",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/3/5",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+6",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*6",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*11",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6*11",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-6",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+2",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*2",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/2",
+      "tags": [
+        "op:/",
+        "res:entier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-8",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/8/3",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/8",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-2",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/2",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,3",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,6",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,6",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,4",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,4",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,1",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,1",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "3,2",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "2,3",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "3,7",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "2,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,6",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,2",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,8",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "3,5",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "1,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AA",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AB",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BB",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CB",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CC",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WW",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WX",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XX",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YY",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZY",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZZ",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "17",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "24",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "9",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "18",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "36",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "16",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "24",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "48",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "7",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "49",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "5",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "10",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "15",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "20",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "30",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "60",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 2,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6+4",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6*4",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[6, 4]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9+2/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9*2/3",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9-2/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3-9",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "9/2/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[9, 2/3]",
+      "cle": "2/3/9",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7+5",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7*5",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7-5",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "7/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[7, 5]",
+      "cle": "5/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3+5/4",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3*5/4",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3-5/4",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "3/5/4",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[3, 5/4]",
+      "cle": "5/4/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+7",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*7",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-7",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2*9",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "2/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/2",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7+9",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7*9",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7-9",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9-7",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "7/9",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[2, 7, 9]",
+      "cle": "9/7",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-5",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5*3/5",
+      "tags": [
+        "op:*",
+        "res:entier",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "5/3/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/5",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3+3/5",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3*3/5",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3-3/5",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5-3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/3/5",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[5, 3, 3/5]",
+      "cle": "3/5/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+6",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*6",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-6",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4*11",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-4",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "4/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/4",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6+11",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6*11",
+      "tags": [
+        "op:*",
+        "res:grand"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6-11",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11-6",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "6/11",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[4, 6, 11]",
+      "cle": "11/6",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+2",
+      "tags": [
+        "op:+",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*2",
+      "tags": [
+        "op:*",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-2",
+      "tags": [
+        "op:-",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8",
+      "tags": [
+        "op:-",
+        "res:negatif"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/2",
+      "tags": [
+        "op:/",
+        "res:entier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8",
+      "tags": [
+        "op:/",
+        "res:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-8",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/8/3",
+      "tags": [
+        "op:/",
+        "res:entier",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/8",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2+8/3",
+      "tags": [
+        "op:+",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2*8/3",
+      "tags": [
+        "op:*",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2-8/3",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3-2",
+      "tags": [
+        "op:-",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "2/8/3",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction",
+        "division:par-fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F1",
+      "inst": "[8, 2, 8/3]",
+      "cle": "8/3/2",
+      "tags": [
+        "op:/",
+        "res:fraction",
+        "operande:fraction"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "2,3",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,6",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "5,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,6",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(4, 4)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,4",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "7,2",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,4",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "3,2",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,5",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "6,1",
+      "tags": [
+        "dir:avant"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,5",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(5, 3)",
+      "cle": "4,1",
+      "tags": [
+        "dir:arriere"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "3,2",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 1)",
+      "cle": "2,3",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "3,7",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(1, 8)",
+      "cle": "2,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "6,3",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,6",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(8, 4)",
+      "cle": "7,2",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,8",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "4,6",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "3,5",
+      "tags": [
+        "dir:avant",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F2",
+      "inst": "(2, 7)",
+      "cle": "1,5",
+      "tags": [
+        "dir:arriere",
+        "case:bord"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AA",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AB",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "AC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BB",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "BC",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CA",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CB",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{A, B, C}",
+      "cle": "CC",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WW",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WX",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "WZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XX",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XY",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "XZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YY",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "YZ",
+      "tags": [
+        "ordre:alphabetique"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZW",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZX",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZY",
+      "tags": [
+        "ordre:inverse"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F3",
+      "inst": "{W, X, Y, Z}",
+      "cle": "ZZ",
+      "tags": [
+        "paire:doublee"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=17",
+      "cle": "17",
+      "tags": [
+        "diviseur:trivial",
+        "n:premier"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=24",
+      "cle": "24",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "9",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "18",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=36",
+      "cle": "36",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "8",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "16",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "24",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=48",
+      "cle": "48",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "7",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=49",
+      "cle": "49",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "1",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "2",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "3",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "4",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "5",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "6",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "10",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "12",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "15",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "20",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "30",
+      "tags": [
+        "diviseur:interne"
+      ],
+      "rep": 3,
+      "vu": true
+    },
+    {
+      "fam": "F4",
+      "inst": "N=60",
+      "cle": "60",
+      "tags": [
+        "diviseur:trivial"
+      ],
+      "rep": 3,
+      "vu": true
+    }
+  ]
+}
